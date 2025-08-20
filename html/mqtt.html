@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Datos en Vivo - Horus</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/mqtt.js"></script>
+</head>
+<body class="light-mode">
+  <nav class="nav">
+    <h2><a href="../index.html">Inicio</a> | <a href="mqtt.html">Datos en Vivo</a></h2>
+    <label class="theme-switch">
+      <input type="checkbox" class="theme-switch__checkbox">
+      <div class="theme-switch__container">
+        <div class="theme-switch__clouds"></div>
+        <div class="theme-switch__stars-container">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 55" fill="none">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M135.831 3.00688C135.055 3.85027..."></path>
+          </svg>
+        </div>
+        <div class="theme-switch__circle-container">
+          <div class="theme-switch__sun-moon-container">
+            <div class="theme-switch__moon">
+              <div class="theme-switch__spot"></div>
+              <div class="theme-switch__spot"></div>
+              <div class="theme-switch__spot"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </label>
+  </nav>
+
+  <div class="container">
+    <header>
+      <h1>📡 Datos en Tiempo Real</h1>
+    </header>
+
+    <main id="weather-data">
+      <div class="data-card"><span>🌡️ Temperatura</span><strong id="temp">-- °C</strong></div>
+      <div class="data-card"><span>💧 Humedad</span><strong id="hum">-- %</strong></div>
+      <div class="data-card"><span>🔽 Presión</span><strong id="press">-- hPa</strong></div>
+      <div class="data-card"><span>⛰️ Altitud</span><strong id="alt">-- m</strong></div>
+      <div class="data-card"><span>🌫️ PM2.5</span><strong id="pm25">-- µg/m³</strong></div>
+      <div class="data-card"><span>🌫️ PM10</span><strong id="pm10">-- µg/m³</strong></div>
+      <div class="data-card"><span>🌀 Viento</span><strong id="wind">-- km/h</strong></div>
+      <div class="data-card"><span>🧭 Dirección</span><strong id="windDir">-- °</strong></div>
+      <div class="data-card"><span>⛽ Gas</span><strong id="gas">-- kΩ</strong></div>
+      <div class="data-card"><span>🌧️ Lluvia</span><strong id="lluvia">-- mm</strong></div>
+    </main>
+
+    <footer>
+      <p>Conectado vía MQTT a <code>broker.hivemq.com</code></p>
+    </footer>
+  </div>
+
+  <!-- Botón Scroll to Top -->
+  <button class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    <svg viewBox="0 0 384 512">
+      <path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"></path>
+    </svg>
+  </button>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
